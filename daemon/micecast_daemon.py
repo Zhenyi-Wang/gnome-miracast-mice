@@ -584,6 +584,10 @@ class MiceCastService(dbus.service.Object):
             except Exception:
                 pass
         self._pin_file = None
+        if self._run_dir and os.path.isdir(self._run_dir):
+            import shutil
+            shutil.rmtree(self._run_dir, ignore_errors=True)
+        self._run_dir = None
 
     def _watch_engine(self, proc, ip):
         try:
