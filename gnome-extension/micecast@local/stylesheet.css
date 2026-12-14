@@ -1,0 +1,25 @@
+.micecast-dialog-entry {
+    min-width: 240px;
+    margin-top: 8px;
+}
+
+.micecast-dialog-hint {
+    color: #9a9996;
+    font-size: 0.9em;
+    margin-top: 6px;
+}
+
+.micecast-dialog-error {
+    color: #ff7b63;
+    font-size: 0.9em;
+    margin-top: 6px;
+}
+
+.micecast-scroll {
+    max-height: 360px;
+}
+
+.micecast-subitem {
+    padding-left: 24px;
+    font-size: 0.95em;
+}

@@ -1,0 +1,12 @@
+[Unit]
+Description=MiceCast MS-MICE Wireless Display D-Bus Daemon
+After=graphical-session.target pipewire.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 @INSTALL_ROOT@/daemon/micecast_daemon.py
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=graphical-session.target

@@ -1,0 +1,7 @@
+{
+  "uuid": "micecast@local",
+  "name": "GNOME MiceCast",
+  "description": "MS-MICE Miracast wireless display integration for GNOME Quick Settings (PIN + DTLS + WFD LPCM + Extend/Mirror hot-switch).",
+  "shell-version": ["45", "46", "47", "48"],
+  "version": 1
+}
