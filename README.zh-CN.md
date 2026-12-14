@@ -1,4 +1,4 @@
-# GNOME MiceCast (`gnome-micecast`) — GNOME 右上角控制中心 MS-MICE 无线投屏
+# GNOME Miracast MICE (`gnome-miracast-mice`) — GNOME 右上角控制中心 MS-MICE 无线投屏
 
 [English](README.md) | **简体中文**
 

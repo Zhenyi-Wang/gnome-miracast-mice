@@ -1,4 +1,4 @@
-# GNOME MiceCast (`gnome-micecast`) — MS-MICE Wireless Display for GNOME Quick Settings
+# GNOME Miracast MICE (`gnome-miracast-mice`) — MS-MICE Wireless Display for GNOME Quick Settings
 
 **English** | [简体中文](README.zh-CN.md)
 
